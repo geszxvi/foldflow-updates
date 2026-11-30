@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "8.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.2.apk",
-  "notes": "Плавное открытие панели «Тон» и уменьшение экрана, плавные кнопки инструментов."
+  "versionCode": 50,
+  "versionName": "8.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.3.apk",
+  "notes": "Панель «Тон» поднимается вместе с уменьшающимся экраном и больше не наезжает на него."
 }
