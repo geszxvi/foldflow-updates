@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "7.9",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.9.apk",
-  "notes": "Новое раскрытие телефона, исправлена панель «Тон», понятные нажатия кнопок, на раскрытом экране всё помещается без прокрутки."
+  "versionCode": 47,
+  "versionName": "8.0",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.0.apk",
+  "notes": "Экраны и Мои обои помещаются на раскрытом экране целиком. Инструменты предпросмотра — в стиле панели вкладок."
 }
