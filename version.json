@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "6.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.2.apk",
-  "notes": "«Недавние», «Удиви меня» и «Подборка дня» переехали в «Мои обои»."
+  "versionCode": 32,
+  "versionName": "6.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.3.apk",
+  "notes": "«Экраны»: жесты на макете, живые эффекты, «сложить/раскрыть», иконки, режим и скорость. «Мои обои»: одно окно «Применить», фильтры, сортировка, избранное, выбор нескольких, история, временные сюрпризы, переименование, место на телефоне, подборка дня из Wallhaven и Pixabay."
 }
