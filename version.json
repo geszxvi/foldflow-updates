@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "8.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.5.apk",
-  "notes": "Новый экран «Мои обои»: крупная подборка дня с живым видео, мои обои с быстрыми кнопками, рекомендуемое и создание с ИИ."
+  "versionCode": 53,
+  "versionName": "8.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.6.apk",
+  "notes": "Экран обоев целиком на одной странице: значки вместо надписей, компактная кнопка «Применить». Исправлены подписи кнопок."
 }
