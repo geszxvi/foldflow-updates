@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "3.1",
+  "versionCode": 15,
+  "versionName": "3.2",
   "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold.apk",
-  "notes": "Живая панель вкладок: подписи сворачиваются в иконки, капсула перетекает между вкладками, выбор жестом — зажми и веди. Плавные переходы между экранами."
+  "notes": "Название вкладки появляется сразу при переходе."
 }
