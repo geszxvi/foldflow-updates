@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "9.0",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.0.apk",
-  "notes": "Живое видео в «Подборке дня» вернулось — теперь оно не мешает видео-обоям."
+  "versionCode": 58,
+  "versionName": "9.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.1.apk",
+  "notes": "Исправлены зависания при «Применить» и «Назад», приложение заметно легче. Видео подборки дня стартует сразу."
 }
