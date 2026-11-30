@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "3.0",
   "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold.apk",
-  "notes": "Возвращена прежняя пара W27 · Ocean — снова стоит по умолчанию."
+  "notes": "Новый дизайн Chrome: чёрный фон, хромированные кнопки, сфера с переливающимся кольцом, нижняя панель вкладок и вкладка «Настройки»."
 }
