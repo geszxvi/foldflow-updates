@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold.apk",
-  "notes": "Анимация при раскрытии идёт в такт с шарниром; проверка обновлений из приложения."
+  "notes": "Исправлен двойной запуск анимации на внешнем экране после закрытия телефона."
 }
