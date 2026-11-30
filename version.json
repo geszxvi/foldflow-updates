@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold.apk",
-  "notes": "Исправлен двойной запуск анимации на внешнем экране после закрытия телефона."
+  "notes": "Настоящие живые обои W27 (Blue и Gold) с анимацией для внутреннего экрана."
 }
