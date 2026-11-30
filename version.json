@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "5.9",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.9.apk",
-  "notes": "Новая вкладка «Экраны»: живой макет Fold, «Сыграть анимацию», состояние, быстрые эффекты, расписание, недавние и «Удиви меня», подборка дня. Кнопка «наверх» в каталоге — справа внизу."
+  "versionCode": 29,
+  "versionName": "6.0",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.0.apk",
+  "notes": "«Экраны»: компактное состояние в углу, макет меньше на внутреннем экране, ровные подписи эффектов, «Удиви меня» берёт обои из Wallhaven и Pixabay. Исправлены возможные вылеты, ошибки теперь сохраняются в «Диагностике»."
 }
