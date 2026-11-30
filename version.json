@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "8.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.4.apk",
-  "notes": "Новый экран «Мои обои»: крупные плитки, метка «Сейчас», плитка «Добавить», всё управление в одной строке. Ещё плавнее панель «Тон»."
+  "versionCode": 52,
+  "versionName": "8.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.5.apk",
+  "notes": "Новый экран «Мои обои»: крупная подборка дня с живым видео, мои обои с быстрыми кнопками, рекомендуемое и создание с ИИ."
 }
