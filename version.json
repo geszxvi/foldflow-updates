@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "8.6",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.6.apk",
-  "notes": "Экран обоев целиком на одной странице: значки вместо надписей, компактная кнопка «Применить». Исправлены подписи кнопок."
+  "versionCode": 54,
+  "versionName": "8.7",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.7.apk",
+  "notes": "Исправлено зависание при возврате в «Мои обои»."
 }
