@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "3.2",
+  "versionCode": 16,
+  "versionName": "4.0",
   "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold.apk",
-  "notes": "Название вкладки появляется сразу при переходе."
+  "notes": "Предпросмотр на макете Fold, «Поделиться → W27 Unfold», пара из одной картинки, скорость анимации. По желанию: рябь от касания, параллакс, затемнение, обратная анимация при закрытии. Настройки разбиты на разделы."
 }
