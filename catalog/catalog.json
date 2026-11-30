@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "w27-ocean",
+      "name": "W27 · Ocean",
+      "desc": "Свет пробегает по брызгам — классика W27",
+      "cover": "ocean_cover.mp4",
+      "inner": "ocean_inner.mp4",
+      "thumb": "ocean_thumb.jpg"
+    },
+    {
+      "id": "w27-blue",
+      "name": "W27 · Blue",
+      "desc": "Брызги складываются в корону — синий",
+      "cover": "blue_cover.mp4",
+      "inner": "blue_inner.mp4",
+      "thumb": "blue_thumb.jpg"
+    },
+    {
+      "id": "w27-gold",
+      "name": "W27 · Gold",
+      "desc": "Брызги складываются в корону — золото",
+      "cover": "gold_cover.mp4",
+      "inner": "gold_inner.mp4",
+      "thumb": "gold_thumb.jpg"
+    },
+    {
+      "id": "aurora",
+      "name": "Аврора",
+      "desc": "Медленное северное сияние из темноты",
+      "cover": "aurora_cover.mp4",
+      "inner": "aurora_inner.mp4",
+      "thumb": "aurora_thumb.jpg"
+    },
+    {
+      "id": "amber",
+      "name": "Янтарь",
+      "desc": "Тёплый свет проявляется из черноты",
+      "cover": "amber_cover.mp4",
+      "inner": "amber_inner.mp4",
+      "thumb": "amber_thumb.jpg"
+    }
+  ]
+}
