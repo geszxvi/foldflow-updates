@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "6.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.1.apk",
-  "notes": "Без мелькания при выборе обоев из «Недавних». Новая версия видна сразу при запуске. «Удиви меня» подбирает пары разных картинок в одной теме и цветах."
+  "versionCode": 31,
+  "versionName": "6.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.2.apk",
+  "notes": "«Недавние», «Удиви меня» и «Подборка дня» переехали в «Мои обои»."
 }
