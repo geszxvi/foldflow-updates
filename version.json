@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "8.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.3.apk",
-  "notes": "Панель «Тон» поднимается вместе с уменьшающимся экраном и больше не наезжает на него."
+  "versionCode": 51,
+  "versionName": "8.4",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.4.apk",
+  "notes": "Новый экран «Мои обои»: крупные плитки, метка «Сейчас», плитка «Добавить», всё управление в одной строке. Ещё плавнее панель «Тон»."
 }
