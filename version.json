@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "8.9",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.9.apk",
-  "notes": "Исправление зависания после «Применить» и отчёт о зависаниях для точной диагностики."
+  "versionCode": 57,
+  "versionName": "9.0",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.0.apk",
+  "notes": "Живое видео в «Подборке дня» вернулось — теперь оно не мешает видео-обоям."
 }
