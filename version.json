@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "7.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.2.apk",
-  "notes": "Обои больше не «слетают» после обновления и в режиме двух окон. «Экраны»: ползунки силы эффектов, тонировка, блокировка на макете, стрелки ‹ ›. Каталог: свайп между Wallhaven, Pixabay и ИИ."
+  "versionCode": 40,
+  "versionName": "7.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.3.apk",
+  "notes": "Быстрее подписи в нижней панели, плавные ползунки эффектов и панель «Тон», в каталоге вкладки листаются пальцем как страницы."
 }
