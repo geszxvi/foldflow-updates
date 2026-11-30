@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "6.6",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.6.apk",
-  "notes": "«Оживить» картинку прямо на телефоне, ИИ-видео и изменение своего фото по описанию, отдельные обои для экрана блокировки."
+  "versionCode": 36,
+  "versionName": "6.7",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.7.apk",
+  "notes": "Исправлен чёрный экран в Каталоге после выбора своего фото и после окна «Применить»."
 }
