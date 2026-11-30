@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "5.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.5.apk",
-  "notes": "Каталог: полноэкранный предпросмотр (зум для картинок, видео по кругу), кнопка «наверх», плавающая строка поиска при прокрутке."
+  "versionCode": 25,
+  "versionName": "5.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.6.apk",
+  "notes": "Кнопка «наверх» и плавающий поиск появляются и прячутся вместе, быстрее; полупрозрачный стеклянный фон."
 }
