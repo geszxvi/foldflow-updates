@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "5.7",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.7.apk",
-  "notes": "Значок новой версии на вкладке «Настройки» и карточка «Доступно обновление». Плавающий поиск и кнопка «наверх» стали плотнее и заметнее."
+  "versionCode": 27,
+  "versionName": "5.8",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.8.apk",
+  "notes": "Каталог переехал в нижнюю панель. Новое окно «Применить»: макет внешнего и внутреннего экрана, «Заполнить», «Целиком» и ручная подгонка для каждого экрана."
 }
