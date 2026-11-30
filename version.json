@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "9.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.2.apk",
-  "notes": "Исправлено зависание при открытии обоев из «Моих обоев»."
+  "versionCode": 60,
+  "versionName": "9.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.3.apk",
+  "notes": "Найдена и устранена причина зависаний при смене обоев. Видео обоев больше не теряется после переключения."
 }
