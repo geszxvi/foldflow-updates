@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "9.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.1.apk",
-  "notes": "Исправлены зависания при «Применить» и «Назад», приложение заметно легче. Видео подборки дня стартует сразу."
+  "versionCode": 59,
+  "versionName": "9.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.2.apk",
+  "notes": "Исправлено зависание при открытии обоев из «Моих обоев»."
 }
