@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "6.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.4.apk",
-  "notes": "Исправлены вылеты в окне обоев, фильтры не перезагружают подборку дня, убран взмах на макете."
+  "versionCode": 34,
+  "versionName": "6.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.5.apk",
+  "notes": "Стабильность и скорость: приложение разделено на части, единый загрузчик картинок, «Мои обои» обновляются без мигания, экономия заряда. Новое: отчёт о сбое, единый вид меню, «Вернуть» после удаления, поиск по «Моим обоям», «Поделиться парой»."
 }
