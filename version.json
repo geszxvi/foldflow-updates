@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "7.8",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.8.apk",
-  "notes": "Раскрытие как у настоящего Fold: сложенный телефон открывается на петле. Компактная панель «Тон», отклик кнопок, новая иконка."
+  "versionCode": 46,
+  "versionName": "7.9",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.9.apk",
+  "notes": "Новое раскрытие телефона, исправлена панель «Тон», понятные нажатия кнопок, на раскрытом экране всё помещается без прокрутки."
 }
