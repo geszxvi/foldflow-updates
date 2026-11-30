@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "7.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.5.apk",
-  "notes": "Кнопки «Иконки» и «Тон» под макетом — по центру."
+  "versionCode": 43,
+  "versionName": "7.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.6.apk",
+  "notes": "«Экраны»: простые быстрые эффекты, готовые наборы, расход заряда, макет на весь экран, «Как при раскрытии», смена обоев без мелькания."
 }
