@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "5.6",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.6.apk",
-  "notes": "Кнопка «наверх» и плавающий поиск появляются и прячутся вместе, быстрее; полупрозрачный стеклянный фон."
+  "versionCode": 26,
+  "versionName": "5.7",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.7.apk",
+  "notes": "Значок новой версии на вкладке «Настройки» и карточка «Доступно обновление». Плавающий поиск и кнопка «наверх» стали плотнее и заметнее."
 }
