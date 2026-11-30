@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "6.0",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.0.apk",
-  "notes": "«Экраны»: компактное состояние в углу, макет меньше на внутреннем экране, ровные подписи эффектов, «Удиви меня» берёт обои из Wallhaven и Pixabay. Исправлены возможные вылеты, ошибки теперь сохраняются в «Диагностике»."
+  "versionCode": 30,
+  "versionName": "6.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-6.1.apk",
+  "notes": "Без мелькания при выборе обоев из «Недавних». Новая версия видна сразу при запуске. «Удиви меня» подбирает пары разных картинок в одной теме и цветах."
 }
