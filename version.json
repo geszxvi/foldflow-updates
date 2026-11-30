@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "7.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.1.apk",
-  "notes": "Плавные переходы в нижней панели, компактные «Мои обои», «потяни, чтобы обновить» в каталоге, заголовки без названия приложения."
+  "versionCode": 39,
+  "versionName": "7.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-7.2.apk",
+  "notes": "Обои больше не «слетают» после обновления и в режиме двух окон. «Экраны»: ползунки силы эффектов, тонировка, блокировка на макете, стрелки ‹ ›. Каталог: свайп между Wallhaven, Pixabay и ИИ."
 }
