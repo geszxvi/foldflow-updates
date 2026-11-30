@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "8.8",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.8.apk",
-  "notes": "Экран обоев: понятные подписи у кнопок, действия справа вверху на обоих экранах."
+  "versionCode": 56,
+  "versionName": "8.9",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.9.apk",
+  "notes": "Исправление зависания после «Применить» и отчёт о зависаниях для точной диагностики."
 }
