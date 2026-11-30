@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold.apk",
-  "notes": "Настоящие живые обои W27 (Blue и Gold) с анимацией для внутреннего экрана."
+  "notes": "Возвращена прежняя пара W27 · Ocean — снова стоит по умолчанию."
 }
