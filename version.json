@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "8.0",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.0.apk",
-  "notes": "Экраны и Мои обои помещаются на раскрытом экране целиком. Инструменты предпросмотра — в стиле панели вкладок."
+  "versionCode": 48,
+  "versionName": "8.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-8.1.apk",
+  "notes": "Кнопка «Тон» в предпросмотре подсвечивается только когда открыта её панель."
 }
