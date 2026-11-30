@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "5.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.3.apk",
-  "notes": "Каталог: поиск обоев в Wallhaven (без ключа) и Pixabay (видео и фото, нужен бесплатный ключ). Проверка обновлений больше не зависит от кэша сервера."
+  "versionCode": 23,
+  "versionName": "5.4",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-5.4.apk",
+  "notes": "ИИ-генератор обоев (Pollinations) в Каталоге. Бесконечная лента Wallhaven и Pixabay, удобные фильтры, отдельная кнопка поиска, лента больше не тормозит."
 }
