@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "10.7.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.3.apk",
-  "notes": "Наборы одного размера, «Мои обои» шире на внешнем экране, галерея компактнее, кнопка с замком в стиле остальных, панель «Настройка» помещается целиком."
+  "versionCode": 81,
+  "versionName": "10.7.4",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.4.apk",
+  "notes": "Текст на тёмных обоях снова светлый. Новая настройка «Цвет текста на обоях»: авто, светлый, тёмный."
 }
