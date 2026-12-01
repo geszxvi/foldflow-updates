@@ -1,6 +1,6 @@
 {
-  "versionCode": 91,
-  "versionName": "10.9.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.5.apk",
-  "notes": "Переустановка обоев: статус «Работают» обновляется сразу, без лишних запросов про второй экран."
+  "versionCode": 92,
+  "versionName": "10.9.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.6.apk",
+  "notes": "Проверка: чисто белая и чисто чёрная обложки."
 }
