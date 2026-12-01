@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "10.6",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.6.apk",
-  "notes": "Эксперимент: обложка живых обоев для редактора экрана блокировки Samsung — ваши текущие обои вместо заставки."
+  "versionCode": 76,
+  "versionName": "10.6.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.6.1.apk",
+  "notes": "Диагностика: проверка статичной картинки на экране блокировки для каждого экрана."
 }
