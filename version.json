@@ -1,6 +1,6 @@
 {
-  "versionCode": 85,
-  "versionName": "10.8",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.8.apk",
-  "notes": "Цвет текста под обои: на тёмных — светлый, на светлых — тёмный. Приложение само определяет яркость картинки и предлагает переключиться одним нажатием."
+  "versionCode": 86,
+  "versionName": "10.9",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.apk",
+  "notes": "Окно «Применить»: значки приложений и светлый/тёмный текст на макетах. «Применить» сразу открывает установку, если меняется цвет текста."
 }
