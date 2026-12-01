@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "10.5.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.5.2.apk",
-  "notes": "Приложение замечает, если на экране блокировки стоят другие обои, и предлагает вернуть Fold Flow."
+  "versionCode": 75,
+  "versionName": "10.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.6.apk",
+  "notes": "Эксперимент: обложка живых обоев для редактора экрана блокировки Samsung — ваши текущие обои вместо заставки."
 }
