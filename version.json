@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "10.9",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.apk",
-  "notes": "Окно «Применить»: значки приложений и светлый/тёмный текст на макетах. «Применить» сразу открывает установку, если меняется цвет текста."
+  "versionCode": 87,
+  "versionName": "10.9.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.1.apk",
+  "notes": "Цвет текста меняется на обоих экранах. Новые значки светлого и тёмного текста."
 }
