@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "10.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.2.apk",
-  "notes": "Исправлены зависания с фото из галереи, веер фото шире, выбор через Галерею Samsung, обновление подборки дня."
+  "versionCode": 70,
+  "versionName": "10.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.3.apk",
+  "notes": "Подсветка активного набора, новые значки, фото из галереи не сохраняются без подтверждения."
 }
