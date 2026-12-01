@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "items": [
+    {"id": "eclipse", "name": "Затмение", "name_en": "Eclipse", "thumb": "eclipse.jpg", "cover": "eclipse_cover.mp4", "inner": "eclipse_inner.mp4"},
+    {"id": "silk", "name": "Шёлк света", "name_en": "Silk of light", "thumb": "silk.jpg", "cover": "silk_cover.mp4", "inner": "silk_inner.mp4"},
+    {"id": "chrome", "name": "Жидкий металл", "name_en": "Liquid metal", "thumb": "chrome.jpg", "cover": "chrome_cover.mp4", "inner": "chrome_inner.mp4"}
+  ]
+}
