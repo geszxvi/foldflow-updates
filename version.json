@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "9.6",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.6.apk",
-  "notes": "Подробный журнал для диагностики мерцания при разблокировке."
+  "versionCode": 64,
+  "versionName": "9.7",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.7.apk",
+  "notes": "Исправлено мерцание при разблокировке с включёнными эффектами."
 }
