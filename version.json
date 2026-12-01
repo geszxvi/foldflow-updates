@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "9.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.5.apk",
-  "notes": "Искры больше не мигают при разблокировке."
+  "versionCode": 63,
+  "versionName": "9.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.6.apk",
+  "notes": "Подробный журнал для диагностики мерцания при разблокировке."
 }
