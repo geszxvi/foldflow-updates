@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "10.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.5.apk",
-  "notes": "Макеты как настоящий телефон: строка состояния с вашими данными, экран блокировки One UI, значки ваших приложений, кнопка редактора экрана блокировки."
+  "versionCode": 73,
+  "versionName": "10.5.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.5.1.apk",
+  "notes": "Диагностика: проверка картинки для редактора экрана блокировки Samsung."
 }
