@@ -1,6 +1,6 @@
 {
-  "versionCode": 98,
-  "versionName": "11.2.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.2.1.apk",
-  "notes": "«Находки»: переливающаяся кромка идёт ровно по плашке, кружок счётчика больше не обрезается."
+  "versionCode": 99,
+  "versionName": "11.2.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.2.2.apk",
+  "notes": "«Находки»: переливающаяся кромка теперь всегда ровно по краю плашки."
 }
