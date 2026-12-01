@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "9.8",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.8.apk",
-  "notes": "Убран чёрный кадр при быстром раскрытии телефона."
+  "versionCode": 66,
+  "versionName": "9.9",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.9.apk",
+  "notes": "Параллакс переписан: плавный и стабильный в любом положении телефона."
 }
