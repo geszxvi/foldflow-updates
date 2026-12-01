@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "11.4.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.4.1.apk",
-  "notes": "Окна-подсказки подстраиваются под экран при складывании; «Сложите телефон» закрывается сама."
+  "versionCode": 104,
+  "versionName": "11.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.5.apk",
+  "notes": "Новое: «Коллекция Fold Flow» — наши пары-анимации: начало на внешнем экране, продолжение при раскрытии."
 }
