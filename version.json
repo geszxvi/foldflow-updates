@@ -1,6 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "10.9.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.1.apk",
-  "notes": "Цвет текста меняется на обоих экранах. Новые значки светлого и тёмного текста."
+  "versionCode": 88,
+  "versionName": "10.9.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.2.apk",
+  "notes": "Светлая обложка стала светлее: часы на блокировке в режиме «авто» становятся тёмными на светлых обоях."
 }
