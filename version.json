@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "10.9.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.4.apk",
-  "notes": "Обложки без ленты под часами: часы на блокировке — чёрные или белые на обоих экранах."
+  "versionCode": 91,
+  "versionName": "10.9.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.5.apk",
+  "notes": "Переустановка обоев: статус «Работают» обновляется сразу, без лишних запросов про второй экран."
 }
