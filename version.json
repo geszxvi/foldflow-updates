@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "10.7.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.5.apk",
-  "notes": "Убрана настройка «Цвет текста на обоях»."
+  "versionCode": 83,
+  "versionName": "10.7.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.6.apk",
+  "notes": "Диагностика: проверка цвета текста на обоях."
 }
