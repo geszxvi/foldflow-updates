@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "11.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.4.apk",
-  "notes": "Единый стиль значков — как в галерее, без кружков. Быстрые эффекты: включённый — белый с точкой."
+  "versionCode": 103,
+  "versionName": "11.4.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.4.1.apk",
+  "notes": "Окна-подсказки подстраиваются под экран при складывании; «Сложите телефон» закрывается сама."
 }
