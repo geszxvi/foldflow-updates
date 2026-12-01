@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "9.7",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.7.apk",
-  "notes": "Исправлено мерцание при разблокировке с включёнными эффектами."
+  "versionCode": 65,
+  "versionName": "9.8",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.8.apk",
+  "notes": "Убран чёрный кадр при быстром раскрытии телефона."
 }
