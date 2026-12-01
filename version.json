@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "9.9",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.9.apk",
-  "notes": "Параллакс переписан: плавный и стабильный в любом положении телефона."
+  "versionCode": 67,
+  "versionName": "10.0",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.0.apk",
+  "notes": "Плавный параллакс, панель «Эффекты», раздел «Галерея», обновляемое «Рекомендуемое», исправлена лента каталога."
 }
