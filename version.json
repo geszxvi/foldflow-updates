@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "10.9.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.2.apk",
-  "notes": "Светлая обложка стала светлее: часы на блокировке в режиме «авто» становятся тёмными на светлых обоях."
+  "versionCode": 89,
+  "versionName": "10.9.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.9.3.apk",
+  "notes": "Нейтральные обложки: часы на блокировке в режиме «авто» — чисто чёрные или белые, без оттенка."
 }
