@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "10.7",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.apk",
-  "notes": "Экран блокировки по умолчанию — статичная картинка: в редакторе часов Samsung видны ваши обои. Выбор «статичная / живая» в настройках."
+  "versionCode": 78,
+  "versionName": "10.7.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.1.apk",
+  "notes": "Возврат: на экране блокировки снова живые обои по умолчанию."
 }
