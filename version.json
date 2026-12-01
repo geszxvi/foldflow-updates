@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "10.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.4.apk",
-  "notes": "Раскрытие без «доезжающих» часов и значков, галерея: предпросмотр, пары, видео, «Все фото»."
+  "versionCode": 72,
+  "versionName": "10.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.5.apk",
+  "notes": "Макеты как настоящий телефон: строка состояния с вашими данными, экран блокировки One UI, значки ваших приложений, кнопка редактора экрана блокировки."
 }
