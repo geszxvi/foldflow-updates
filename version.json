@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "10.5.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.5.1.apk",
-  "notes": "Диагностика: проверка картинки для редактора экрана блокировки Samsung."
+  "versionCode": 74,
+  "versionName": "10.5.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.5.2.apk",
+  "notes": "Приложение замечает, если на экране блокировки стоят другие обои, и предлагает вернуть Fold Flow."
 }
