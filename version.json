@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "10.6.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.6.1.apk",
-  "notes": "Диагностика: проверка статичной картинки на экране блокировки для каждого экрана."
+  "versionCode": 77,
+  "versionName": "10.7",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.apk",
+  "notes": "Экран блокировки по умолчанию — статичная картинка: в редакторе часов Samsung видны ваши обои. Выбор «статичная / живая» в настройках."
 }
