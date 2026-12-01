@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "10.7.7",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.7.apk",
-  "notes": "Проверка: тёмная обложка живых обоев."
+  "versionCode": 85,
+  "versionName": "10.8",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.8.apk",
+  "notes": "Цвет текста под обои: на тёмных — светлый, на светлых — тёмный. Приложение само определяет яркость картинки и предлагает переключиться одним нажатием."
 }
