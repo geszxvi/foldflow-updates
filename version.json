@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "10.7.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.2.apk",
-  "notes": "Новая обложка живых обоев: стандартная картинка Galaxy Z Fold 8 Ultra вместо брызг."
+  "versionCode": 80,
+  "versionName": "10.7.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.7.3.apk",
+  "notes": "Наборы одного размера, «Мои обои» шире на внешнем экране, галерея компактнее, кнопка с замком в стиле остальных, панель «Настройка» помещается целиком."
 }
