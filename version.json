@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "11.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.3.apk",
-  "notes": "Уборка и ускорение: складывание без перезапуска окон, точные пропорции экранов с первого запуска, убрана кнопка «Замок»."
+  "versionCode": 101,
+  "versionName": "11.3.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.3.1.apk",
+  "notes": "Если искры на паузе из-за экономии заряда — на кнопке появляется значок батарейки и короткая подсказка."
 }
