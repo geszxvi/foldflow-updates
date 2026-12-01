@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "10.0",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.0.apk",
-  "notes": "Плавный параллакс, панель «Эффекты», раздел «Галерея», обновляемое «Рекомендуемое», исправлена лента каталога."
+  "versionCode": 68,
+  "versionName": "10.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-10.1.apk",
+  "notes": "Настройка картинки как в фоторедакторе, веер фото из галереи, кнопка обновления рекомендаций."
 }
