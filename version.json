@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "9.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.4.apk",
-  "notes": "Убрано мерцание при разблокировке, исправлена анимация кнопок-сфер."
+  "versionCode": 62,
+  "versionName": "9.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.5.apk",
+  "notes": "Искры больше не мигают при разблокировке."
 }
