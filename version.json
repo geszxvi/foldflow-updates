@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "9.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.3.apk",
-  "notes": "Найдена и устранена причина зависаний при смене обоев. Видео обоев больше не теряется после переключения."
+  "versionCode": 61,
+  "versionName": "9.4",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-9.4.apk",
+  "notes": "Убрано мерцание при разблокировке, исправлена анимация кнопок-сфер."
 }
