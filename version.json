@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "11.2.2",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.2.2.apk",
-  "notes": "«Находки»: переливающаяся кромка теперь всегда ровно по краю плашки."
+  "versionCode": 100,
+  "versionName": "11.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.3.apk",
+  "notes": "Уборка и ускорение: складывание без перезапуска окон, точные пропорции экранов с первого запуска, убрана кнопка «Замок»."
 }
