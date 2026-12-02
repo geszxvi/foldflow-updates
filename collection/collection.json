@@ -2,20 +2,20 @@
  "version": 5,
  "items": [
   {
+   "id": "blackhole_bl2",
+   "name": "Чёрная дыра",
+   "name_en": "Black hole",
+   "thumb": "blackhole_bl2.jpg",
+   "cover": "blackhole_bl2_cover.mp4",
+   "inner": "blackhole_bl2_inner.mp4"
+  },
+  {
    "id": "flower_bl1",
    "name": "Цветок из металла",
    "name_en": "Metal flower",
    "thumb": "flower_bl1.jpg",
    "cover": "flower_bl1_cover.mp4",
    "inner": "flower_bl1_inner.mp4"
-  },
-  {
-   "id": "blackhole_bl1",
-   "name": "Чёрная дыра",
-   "name_en": "Black hole",
-   "thumb": "blackhole_bl1.jpg",
-   "cover": "blackhole_bl1_cover.mp4",
-   "inner": "blackhole_bl1_inner.mp4"
   },
   {
    "id": "chrome_bl1",
