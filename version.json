@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "11.8",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.8.apk",
-  "notes": "Обои стали чётче: убраны зубцы на краях. «Мои обои» больше не наполняются копиями. Кнопка «Анимация» на внешнем экране."
+  "versionCode": 109,
+  "versionName": "11.9",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.9.apk",
+  "notes": "В «Диагностике» — угол шарнира вживую. При быстром раскрытии больше нет вспышки старого кадра."
 }
