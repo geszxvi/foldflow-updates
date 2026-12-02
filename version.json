@@ -1,6 +1,6 @@
 {
-  "versionCode": 106,
-  "versionName": "11.6.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.6.1.apk",
-  "notes": "Искры и параллакс больше не замирают после анимации видеообоев (пары из коллекции)."
+  "versionCode": 107,
+  "versionName": "11.7",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.7.apk",
+  "notes": "Коллекция: новые пары и тайминги, на главной три пары и стрелка на все. В окне «Применить» — кнопка «Анимация»."
 }

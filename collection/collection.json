@@ -1,61 +1,61 @@
 {
- "version": 2,
+ "version": 3,
  "items": [
   {
-   "id": "eclipse_v2",
-   "name": "Затмение",
-   "name_en": "Eclipse",
-   "thumb": "eclipse_v2.jpg",
-   "cover": "eclipse_v2_cover.mp4",
-   "inner": "eclipse_v2_inner.mp4"
-  },
-  {
-   "id": "sunrise_v2",
-   "name": "Восход на орбите",
-   "name_en": "Orbital sunrise",
-   "thumb": "sunrise_v2.jpg",
-   "cover": "sunrise_v2_cover.mp4",
-   "inner": "sunrise_v2_inner.mp4"
-  },
-  {
-   "id": "rings_v2",
-   "name": "Кольца",
-   "name_en": "Rings",
-   "thumb": "rings_v2.jpg",
-   "cover": "rings_v2_cover.mp4",
-   "inner": "rings_v2_inner.mp4"
-  },
-  {
-   "id": "aurora_v2",
-   "name": "Северное сияние",
-   "name_en": "Aurora",
-   "thumb": "aurora_v2.jpg",
-   "cover": "aurora_v2_cover.mp4",
-   "inner": "aurora_v2_inner.mp4"
-  },
-  {
-   "id": "silk_v2",
+   "id": "silk_v3",
    "name": "Шёлк света",
    "name_en": "Silk of light",
-   "thumb": "silk_v2.jpg",
-   "cover": "silk_v2_cover.mp4",
-   "inner": "silk_v2_inner.mp4"
+   "thumb": "silk_v3.jpg",
+   "cover": "silk_v3_cover.mp4",
+   "inner": "silk_v3_inner.mp4"
   },
   {
-   "id": "prism_v2",
-   "name": "Призма",
-   "name_en": "Prism",
-   "thumb": "prism_v2.jpg",
-   "cover": "prism_v2_cover.mp4",
-   "inner": "prism_v2_inner.mp4"
+   "id": "orbits_v3",
+   "name": "Орбиты света",
+   "name_en": "Orbits of light",
+   "thumb": "orbits_v3.jpg",
+   "cover": "orbits_v3_cover.mp4",
+   "inner": "orbits_v3_inner.mp4"
   },
   {
-   "id": "metal_v2",
+   "id": "sunrise_nasa",
+   "name": "Восход над Землёй",
+   "name_en": "Sunrise over Earth",
+   "thumb": "sunrise_nasa.jpg",
+   "cover": "sunrise_nasa_cover.mp4",
+   "inner": "sunrise_nasa_inner.mp4"
+  },
+  {
+   "id": "metal_v3",
    "name": "Жидкий металл",
    "name_en": "Liquid metal",
-   "thumb": "metal_v2.jpg",
-   "cover": "metal_v2_cover.mp4",
-   "inner": "metal_v2_inner.mp4"
+   "thumb": "metal_v3.jpg",
+   "cover": "metal_v3_cover.mp4",
+   "inner": "metal_v3_inner.mp4"
+  },
+  {
+   "id": "aurora_nasa",
+   "name": "Сияние над Землёй",
+   "name_en": "Aurora over Earth",
+   "thumb": "aurora_nasa.jpg",
+   "cover": "aurora_nasa_cover.mp4",
+   "inner": "aurora_nasa_inner.mp4"
+  },
+  {
+   "id": "wave_v3",
+   "name": "Волна",
+   "name_en": "Wave",
+   "thumb": "wave_v3.jpg",
+   "cover": "wave_v3_cover.mp4",
+   "inner": "wave_v3_inner.mp4"
+  },
+  {
+   "id": "spheres_v3",
+   "name": "Сферы",
+   "name_en": "Spheres",
+   "thumb": "spheres_v3.jpg",
+   "cover": "spheres_v3_cover.mp4",
+   "inner": "spheres_v3_inner.mp4"
   }
  ]
 }
