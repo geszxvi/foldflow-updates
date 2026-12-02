@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "items": [
   {
    "id": "silk_v4",
@@ -10,12 +10,12 @@
    "inner": "silk_v4_inner.mp4"
   },
   {
-   "id": "orbits_v4",
+   "id": "orbits_v5",
    "name": "Орбиты света",
    "name_en": "Orbits of light",
-   "thumb": "orbits_v4.jpg",
-   "cover": "orbits_v4_cover.mp4",
-   "inner": "orbits_v4_inner.mp4"
+   "thumb": "orbits_v5.jpg",
+   "cover": "orbits_v5_cover.mp4",
+   "inner": "orbits_v5_inner.mp4"
   },
   {
    "id": "sunrise_nasa",
@@ -42,20 +42,20 @@
    "inner": "aurora_nasa_inner.mp4"
   },
   {
-   "id": "wave_v4",
+   "id": "wave_v5",
    "name": "Волна",
    "name_en": "Wave",
-   "thumb": "wave_v4.jpg",
-   "cover": "wave_v4_cover.mp4",
-   "inner": "wave_v4_inner.mp4"
+   "thumb": "wave_v5.jpg",
+   "cover": "wave_v5_cover.mp4",
+   "inner": "wave_v5_inner.mp4"
   },
   {
-   "id": "spheres_v4",
+   "id": "spheres_v5",
    "name": "Сферы",
    "name_en": "Spheres",
-   "thumb": "spheres_v4.jpg",
-   "cover": "spheres_v4_cover.mp4",
-   "inner": "spheres_v4_inner.mp4"
+   "thumb": "spheres_v5.jpg",
+   "cover": "spheres_v5_cover.mp4",
+   "inner": "spheres_v5_inner.mp4"
   }
  ]
 }
