@@ -2,12 +2,12 @@
  "version": 5,
  "items": [
   {
-   "id": "silk_v4",
+   "id": "silk_v5",
    "name": "Шёлк света",
    "name_en": "Silk of light",
-   "thumb": "silk_v4.jpg",
-   "cover": "silk_v4_cover.mp4",
-   "inner": "silk_v4_inner.mp4"
+   "thumb": "silk_v5.jpg",
+   "cover": "silk_v5_cover.mp4",
+   "inner": "silk_v5_inner.mp4"
   },
   {
    "id": "orbits_v5",
