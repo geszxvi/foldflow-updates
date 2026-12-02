@@ -10,28 +10,12 @@
    "inner": "flower_bl1_inner.mp4"
   },
   {
-   "id": "prism_bl1",
-   "name": "Призма",
-   "name_en": "Prism",
-   "thumb": "prism_bl1.jpg",
-   "cover": "prism_bl1_cover.mp4",
-   "inner": "prism_bl1_inner.mp4"
-  },
-  {
    "id": "blackhole_bl1",
    "name": "Чёрная дыра",
    "name_en": "Black hole",
    "thumb": "blackhole_bl1.jpg",
    "cover": "blackhole_bl1_cover.mp4",
    "inner": "blackhole_bl1_inner.mp4"
-  },
-  {
-   "id": "silk_bl1",
-   "name": "Шёлк",
-   "name_en": "Silk",
-   "thumb": "silk_bl1.jpg",
-   "cover": "silk_bl1_cover.mp4",
-   "inner": "silk_bl1_inner.mp4"
   },
   {
    "id": "chrome_bl1",
