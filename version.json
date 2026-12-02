@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "11.9",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.9.apk",
-  "notes": "В «Диагностике» — угол шарнира вживую. При быстром раскрытии больше нет вспышки старого кадра."
+  "versionCode": 110,
+  "versionName": "11.9.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.9.1.apk",
+  "notes": "Диагностика: все датчики складывания, включая датчики Samsung."
 }
