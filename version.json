@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "11.12",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.12.apk",
-  "notes": "Исправлены тормоза на внутреннем экране с «Разломом»."
+  "versionCode": 114,
+  "versionName": "11.13",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.13.apk",
+  "notes": "«Разлом» с молниями на обоих экранах, новая живая обоина «Ртуть». Исправлена вспышка при быстром раскрытии."
 }

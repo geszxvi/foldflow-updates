@@ -60,14 +60,24 @@
  ],
  "live": [
   {
-   "id": "rift_v2",
+   "id": "rift_v3",
    "kind": "live",
-   "scene": "rift2",
+   "scene": "rift3",
    "name": "Разлом",
    "name_en": "Rift",
-   "thumb": "rift_v2.jpg",
-   "cover": "rift_v2_cover.jpg",
-   "inner": "rift_v2_inner.jpg"
+   "thumb": "rift_v3.jpg",
+   "cover": "rift_v3_cover.jpg",
+   "inner": "rift_v3_inner.jpg"
+  },
+  {
+   "id": "mercury_v1",
+   "kind": "live",
+   "scene": "mercury",
+   "name": "Ртуть",
+   "name_en": "Mercury",
+   "thumb": "mercury_v1.jpg",
+   "cover": "mercury_v1_cover.jpg",
+   "inner": "mercury_v1_inner.jpg"
   }
  ]
 }
