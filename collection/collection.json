@@ -2,12 +2,12 @@
  "version": 5,
  "items": [
   {
-   "id": "rift_v4",
+   "id": "rift_v5",
    "name": "Разлом",
    "name_en": "Rift",
-   "thumb": "rift_v4.jpg",
-   "cover": "rift_v4_cover.mp4",
-   "inner": "rift_v4_inner.mp4"
+   "thumb": "rift_v5.jpg",
+   "cover": "rift_v5_cover.mp4",
+   "inner": "rift_v5_inner.mp4"
   },
   {
    "id": "mercury_v2",
