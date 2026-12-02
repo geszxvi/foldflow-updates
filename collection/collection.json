@@ -60,14 +60,14 @@
  ],
  "live": [
   {
-   "id": "rift_live",
+   "id": "rift_v2",
    "kind": "live",
-   "scene": "rift",
+   "scene": "rift2",
    "name": "Разлом",
    "name_en": "Rift",
-   "thumb": "rift_live.jpg",
-   "cover": "rift_live_cover.jpg",
-   "inner": "rift_live_inner.jpg"
+   "thumb": "rift_v2.jpg",
+   "cover": "rift_v2_cover.jpg",
+   "inner": "rift_v2_inner.jpg"
   }
  ]
 }
