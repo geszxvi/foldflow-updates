@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "11.6",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.6.apk",
-  "notes": "Коллекция Fold Flow: 7 пар-анимаций в полном разрешении, с законченной анимацией и точным стыком при раскрытии."
+  "versionCode": 106,
+  "versionName": "11.6.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.6.1.apk",
+  "notes": "Искры и параллакс больше не замирают после анимации видеообоев (пары из коллекции)."
 }
