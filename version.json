@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "11.9.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.9.1.apk",
-  "notes": "Диагностика: все датчики складывания, включая датчики Samsung."
+  "versionCode": 111,
+  "versionName": "11.10",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.10.apk",
+  "notes": "Новое: «Разлом» — первые живые обои Fold Flow, их рисует сам телефон. Коллекция открывается плавно. Обратная анимация не трогает пары коллекции."
 }

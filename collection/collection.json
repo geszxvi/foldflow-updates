@@ -57,5 +57,17 @@
    "cover": "spheres_v5_cover.mp4",
    "inner": "spheres_v5_inner.mp4"
   }
+ ],
+ "live": [
+  {
+   "id": "rift_live",
+   "kind": "live",
+   "scene": "rift",
+   "name": "Разлом",
+   "name_en": "Rift",
+   "thumb": "rift_live.jpg",
+   "cover": "rift_live_cover.jpg",
+   "inner": "rift_live_inner.jpg"
+  }
  ]
 }
