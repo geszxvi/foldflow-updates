@@ -2,6 +2,46 @@
  "version": 5,
  "items": [
   {
+   "id": "flower_bl1",
+   "name": "Цветок из металла",
+   "name_en": "Metal flower",
+   "thumb": "flower_bl1.jpg",
+   "cover": "flower_bl1_cover.mp4",
+   "inner": "flower_bl1_inner.mp4"
+  },
+  {
+   "id": "prism_bl1",
+   "name": "Призма",
+   "name_en": "Prism",
+   "thumb": "prism_bl1.jpg",
+   "cover": "prism_bl1_cover.mp4",
+   "inner": "prism_bl1_inner.mp4"
+  },
+  {
+   "id": "blackhole_bl1",
+   "name": "Чёрная дыра",
+   "name_en": "Black hole",
+   "thumb": "blackhole_bl1.jpg",
+   "cover": "blackhole_bl1_cover.mp4",
+   "inner": "blackhole_bl1_inner.mp4"
+  },
+  {
+   "id": "silk_bl1",
+   "name": "Шёлк",
+   "name_en": "Silk",
+   "thumb": "silk_bl1.jpg",
+   "cover": "silk_bl1_cover.mp4",
+   "inner": "silk_bl1_inner.mp4"
+  },
+  {
+   "id": "chrome_bl1",
+   "name": "Жидкий хром",
+   "name_en": "Liquid chrome",
+   "thumb": "chrome_bl1.jpg",
+   "cover": "chrome_bl1_cover.mp4",
+   "inner": "chrome_bl1_inner.mp4"
+  },
+  {
    "id": "rift_v5",
    "name": "Разлом",
    "name_en": "Rift",
