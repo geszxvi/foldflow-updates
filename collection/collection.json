@@ -1,21 +1,21 @@
 {
- "version": 3,
+ "version": 4,
  "items": [
   {
-   "id": "silk_v3",
+   "id": "silk_v4",
    "name": "Шёлк света",
    "name_en": "Silk of light",
-   "thumb": "silk_v3.jpg",
-   "cover": "silk_v3_cover.mp4",
-   "inner": "silk_v3_inner.mp4"
+   "thumb": "silk_v4.jpg",
+   "cover": "silk_v4_cover.mp4",
+   "inner": "silk_v4_inner.mp4"
   },
   {
-   "id": "orbits_v3",
+   "id": "orbits_v4",
    "name": "Орбиты света",
    "name_en": "Orbits of light",
-   "thumb": "orbits_v3.jpg",
-   "cover": "orbits_v3_cover.mp4",
-   "inner": "orbits_v3_inner.mp4"
+   "thumb": "orbits_v4.jpg",
+   "cover": "orbits_v4_cover.mp4",
+   "inner": "orbits_v4_inner.mp4"
   },
   {
    "id": "sunrise_nasa",
@@ -26,12 +26,12 @@
    "inner": "sunrise_nasa_inner.mp4"
   },
   {
-   "id": "metal_v3",
+   "id": "metal_v4",
    "name": "Жидкий металл",
    "name_en": "Liquid metal",
-   "thumb": "metal_v3.jpg",
-   "cover": "metal_v3_cover.mp4",
-   "inner": "metal_v3_inner.mp4"
+   "thumb": "metal_v4.jpg",
+   "cover": "metal_v4_cover.mp4",
+   "inner": "metal_v4_inner.mp4"
   },
   {
    "id": "aurora_nasa",
@@ -42,20 +42,20 @@
    "inner": "aurora_nasa_inner.mp4"
   },
   {
-   "id": "wave_v3",
+   "id": "wave_v4",
    "name": "Волна",
    "name_en": "Wave",
-   "thumb": "wave_v3.jpg",
-   "cover": "wave_v3_cover.mp4",
-   "inner": "wave_v3_inner.mp4"
+   "thumb": "wave_v4.jpg",
+   "cover": "wave_v4_cover.mp4",
+   "inner": "wave_v4_inner.mp4"
   },
   {
-   "id": "spheres_v3",
+   "id": "spheres_v4",
    "name": "Сферы",
    "name_en": "Spheres",
-   "thumb": "spheres_v3.jpg",
-   "cover": "spheres_v3_cover.mp4",
-   "inner": "spheres_v3_inner.mp4"
+   "thumb": "spheres_v4.jpg",
+   "cover": "spheres_v4_cover.mp4",
+   "inner": "spheres_v4_inner.mp4"
   }
  ]
 }
