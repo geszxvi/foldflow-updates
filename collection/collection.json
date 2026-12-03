@@ -10,12 +10,12 @@
    "inner": "flower_bl3_inner.mp4"
   },
   {
-   "id": "blackhole_bl3",
+   "id": "blackhole_v6",
    "name": "Чёрная дыра",
-   "name_en": "Black hole",
-   "thumb": "blackhole_bl3.jpg",
-   "cover": "blackhole_bl3_cover.mp4",
-   "inner": "blackhole_bl3_inner.mp4"
+   "name_en": "Black Hole",
+   "thumb": "blackhole_v6.jpg",
+   "cover": "blackhole_v6_cover.mp4",
+   "inner": "blackhole_v6_inner.mp4"
   },
   {
    "id": "rift_v5",
