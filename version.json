@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "11.13",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.13.apk",
-  "notes": "«Разлом» с молниями на обоих экранах, новая живая обоина «Ртуть». Исправлена вспышка при быстром раскрытии."
+  "versionCode": 115,
+  "versionName": "11.14",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.14.apk",
+  "notes": "Коллекция обновляется при каждом открытии, лучшие пары первыми. Обои больше не замирают после разблокировки."
 }

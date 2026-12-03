@@ -2,12 +2,28 @@
  "version": 5,
  "items": [
   {
+   "id": "metal_v4",
+   "name": "Жидкий металл",
+   "name_en": "Liquid metal",
+   "thumb": "metal_v4.jpg",
+   "cover": "metal_v4_cover.mp4",
+   "inner": "metal_v4_inner.mp4"
+  },
+  {
    "id": "flower_bl3",
    "name": "Цветок из металла",
    "name_en": "Metal flower",
    "thumb": "flower_bl3.jpg",
    "cover": "flower_bl3_cover.mp4",
    "inner": "flower_bl3_inner.mp4"
+  },
+  {
+   "id": "orbits_v5",
+   "name": "Орбиты света",
+   "name_en": "Orbits of light",
+   "thumb": "orbits_v5.jpg",
+   "cover": "orbits_v5_cover.mp4",
+   "inner": "orbits_v5_inner.mp4"
   },
   {
    "id": "blackhole_v7",
@@ -42,28 +58,12 @@
    "inner": "silk_v5_inner.mp4"
   },
   {
-   "id": "orbits_v5",
-   "name": "Орбиты света",
-   "name_en": "Orbits of light",
-   "thumb": "orbits_v5.jpg",
-   "cover": "orbits_v5_cover.mp4",
-   "inner": "orbits_v5_inner.mp4"
-  },
-  {
    "id": "sunrise_nasa",
    "name": "Восход над Землёй",
    "name_en": "Sunrise over Earth",
    "thumb": "sunrise_nasa.jpg",
    "cover": "sunrise_nasa_cover.mp4",
    "inner": "sunrise_nasa_inner.mp4"
-  },
-  {
-   "id": "metal_v4",
-   "name": "Жидкий металл",
-   "name_en": "Liquid metal",
-   "thumb": "metal_v4.jpg",
-   "cover": "metal_v4_cover.mp4",
-   "inner": "metal_v4_inner.mp4"
   },
   {
    "id": "aurora_nasa",
