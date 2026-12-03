@@ -2,20 +2,20 @@
  "version": 5,
  "items": [
   {
+   "id": "flower_bl3",
+   "name": "Цветок из металла",
+   "name_en": "Metal flower",
+   "thumb": "flower_bl3.jpg",
+   "cover": "flower_bl3_cover.mp4",
+   "inner": "flower_bl3_inner.mp4"
+  },
+  {
    "id": "blackhole_bl3",
    "name": "Чёрная дыра",
    "name_en": "Black hole",
    "thumb": "blackhole_bl3.jpg",
    "cover": "blackhole_bl3_cover.mp4",
    "inner": "blackhole_bl3_inner.mp4"
-  },
-  {
-   "id": "flower_bl2",
-   "name": "Цветок из металла",
-   "name_en": "Metal flower",
-   "thumb": "flower_bl2.jpg",
-   "cover": "flower_bl2_cover.mp4",
-   "inner": "flower_bl2_inner.mp4"
   },
   {
    "id": "rift_v5",
