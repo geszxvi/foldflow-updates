@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "11.14",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.14.apk",
-  "notes": "Коллекция обновляется при каждом открытии, лучшие пары первыми. Обои больше не замирают после разблокировки."
+  "versionCode": 116,
+  "versionName": "11.15",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.15.apk",
+  "notes": "При раскрытии телефона сразу появляется первый кадр анимации — без чёрного экрана."
 }
