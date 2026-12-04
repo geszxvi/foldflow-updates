@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "11.19",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.19.apk",
-  "notes": "«Эффекты» переделаны: на внешнем экране — макет и значки-вкладки, на внутреннем — макет слева и список эффектов справа. Без прокрутки."
+  "versionCode": 121,
+  "versionName": "11.20",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.20.apk",
+  "notes": "«Эффекты»: настройки раскрываются и сворачиваются плавно."
 }
