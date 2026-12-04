@@ -112,16 +112,6 @@
    "phone_thumb": "sunrise_nasa_phone.jpg"
   },
   {
-   "id": "aurora_nasa",
-   "name": "Сияние над Землёй",
-   "name_en": "Aurora over Earth",
-   "thumb": "aurora_nasa.jpg",
-   "cover": "aurora_nasa_cover.mp4",
-   "inner": "aurora_nasa_inner.mp4",
-   "phone": "aurora_nasa_phone.mp4",
-   "phone_thumb": "aurora_nasa_phone.jpg"
-  },
-  {
    "id": "wave_v5",
    "name": "Волна",
    "name_en": "Wave",
