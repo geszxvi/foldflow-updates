@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "11.22",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.22.apk",
-  "notes": "Новые эффекты: блик при наклоне и искры от касания. Быстрые эффекты на главном листаются свайпом вверх."
+  "versionCode": 124,
+  "versionName": "11.23",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.23.apk",
+  "notes": "Новое в настройках: «Сообщить о проблеме», «Сбросить настройки», «Проиграть анимацию», разные эффекты на внешнем и внутреннем экране."
 }
