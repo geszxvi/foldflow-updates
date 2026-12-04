@@ -7,7 +7,8 @@
    "name_en": "Liquid metal",
    "thumb": "metal_v4.jpg",
    "cover": "metal_v4_cover.mp4",
-   "inner": "metal_v4_inner.mp4"
+   "inner": "metal_v4_inner.mp4",
+   "phone": "metal_v4_phone.mp4"
   },
   {
    "id": "flower_bl3",
@@ -15,7 +16,8 @@
    "name_en": "Metal flower",
    "thumb": "flower_bl3.jpg",
    "cover": "flower_bl3_cover.mp4",
-   "inner": "flower_bl3_inner.mp4"
+   "inner": "flower_bl3_inner.mp4",
+   "phone": "flower_bl3_phone.mp4"
   },
   {
    "id": "orbits_v5",
@@ -23,7 +25,8 @@
    "name_en": "Orbits of light",
    "thumb": "orbits_v5.jpg",
    "cover": "orbits_v5_cover.mp4",
-   "inner": "orbits_v5_inner.mp4"
+   "inner": "orbits_v5_inner.mp4",
+   "phone": "orbits_v5_phone.mp4"
   },
   {
    "id": "blackhole_v9",
@@ -31,31 +34,35 @@
    "name_en": "Black Hole",
    "thumb": "blackhole_v9.jpg",
    "cover": "blackhole_v9_cover.mp4",
-   "inner": "blackhole_v9_inner.mp4"
+   "inner": "blackhole_v9_inner.mp4",
+   "phone": "blackhole_v9_phone.mp4"
   },
   {
    "id": "smoke_v2",
    "name": "Дым",
-   "name_en": "Smoke\n",
+   "name_en": "Smoke",
    "thumb": "smoke_v2.jpg",
    "cover": "smoke_v2_cover.mp4",
-   "inner": "smoke_v2_inner.mp4"
+   "inner": "smoke_v2_inner.mp4",
+   "phone": "smoke_v2_phone.mp4"
   },
   {
    "id": "plume_red_v2",
    "name": "Красный дым",
-   "name_en": "Red Smoke\n",
+   "name_en": "Red Smoke",
    "thumb": "plume_red_v2.jpg",
    "cover": "plume_red_v2_cover.mp4",
-   "inner": "plume_red_v2_inner.mp4"
+   "inner": "plume_red_v2_inner.mp4",
+   "phone": "plume_red_v2_phone.mp4"
   },
   {
    "id": "plume_blue_v1",
    "name": "Синий дым",
-   "name_en": "Blue Smoke\n",
+   "name_en": "Blue Smoke",
    "thumb": "plume_blue_v1.jpg",
    "cover": "plume_blue_v1_cover.mp4",
-   "inner": "plume_blue_v1_inner.mp4"
+   "inner": "plume_blue_v1_inner.mp4",
+   "phone": "plume_blue_v1_phone.mp4"
   },
   {
    "id": "rift_v5",
@@ -63,7 +70,8 @@
    "name_en": "Rift",
    "thumb": "rift_v5.jpg",
    "cover": "rift_v5_cover.mp4",
-   "inner": "rift_v5_inner.mp4"
+   "inner": "rift_v5_inner.mp4",
+   "phone": "rift_v5_phone.mp4"
   },
   {
    "id": "mercury_v2",
@@ -71,7 +79,8 @@
    "name_en": "Mercury",
    "thumb": "mercury_v2.jpg",
    "cover": "mercury_v2_cover.mp4",
-   "inner": "mercury_v2_inner.mp4"
+   "inner": "mercury_v2_inner.mp4",
+   "phone": "mercury_v2_phone.mp4"
   },
   {
    "id": "silk_v5",
@@ -79,7 +88,8 @@
    "name_en": "Silk of light",
    "thumb": "silk_v5.jpg",
    "cover": "silk_v5_cover.mp4",
-   "inner": "silk_v5_inner.mp4"
+   "inner": "silk_v5_inner.mp4",
+   "phone": "silk_v5_phone.mp4"
   },
   {
    "id": "sunrise_nasa",
@@ -87,7 +97,8 @@
    "name_en": "Sunrise over Earth",
    "thumb": "sunrise_nasa.jpg",
    "cover": "sunrise_nasa_cover.mp4",
-   "inner": "sunrise_nasa_inner.mp4"
+   "inner": "sunrise_nasa_inner.mp4",
+   "phone": "sunrise_nasa_phone.mp4"
   },
   {
    "id": "aurora_nasa",
@@ -95,7 +106,8 @@
    "name_en": "Aurora over Earth",
    "thumb": "aurora_nasa.jpg",
    "cover": "aurora_nasa_cover.mp4",
-   "inner": "aurora_nasa_inner.mp4"
+   "inner": "aurora_nasa_inner.mp4",
+   "phone": "aurora_nasa_phone.mp4"
   },
   {
    "id": "wave_v5",
@@ -103,7 +115,8 @@
    "name_en": "Wave",
    "thumb": "wave_v5.jpg",
    "cover": "wave_v5_cover.mp4",
-   "inner": "wave_v5_inner.mp4"
+   "inner": "wave_v5_inner.mp4",
+   "phone": "wave_v5_phone.mp4"
   },
   {
    "id": "spheres_v5",
@@ -111,7 +124,8 @@
    "name_en": "Spheres",
    "thumb": "spheres_v5.jpg",
    "cover": "spheres_v5_cover.mp4",
-   "inner": "spheres_v5_inner.mp4"
+   "inner": "spheres_v5_inner.mp4",
+   "phone": "spheres_v5_phone.mp4"
   }
  ]
 }
