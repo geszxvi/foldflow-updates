@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "11.32",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.32.apk",
-  "notes": "«Эффекты»: списки во всю высоту экрана, раскрытый эффект сам показывается целиком."
+  "versionCode": 134,
+  "versionName": "11.33",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.33.apk",
+  "notes": "Плавнее раскрытие настроек в «Эффектах». В «Интернете» — плитки сайтов с картинкой и логотипом."
 }
