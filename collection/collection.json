@@ -34,12 +34,12 @@
    "inner": "blackhole_v9_inner.mp4"
   },
   {
-   "id": "smoke_v1",
+   "id": "smoke_v2",
    "name": "Дым",
-   "name_en": "Smoke",
-   "thumb": "smoke_v1.jpg",
-   "cover": "smoke_v1_cover.mp4",
-   "inner": "smoke_v1_inner.mp4"
+   "name_en": "Smoke\n",
+   "thumb": "smoke_v2.jpg",
+   "cover": "smoke_v2_cover.mp4",
+   "inner": "smoke_v2_inner.mp4"
   },
   {
    "id": "plume_red_v2",
