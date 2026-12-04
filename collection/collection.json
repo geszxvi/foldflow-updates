@@ -47,22 +47,22 @@
    "phone": "smoke_v2_phone.mp4"
   },
   {
-   "id": "plume_red_v2",
+   "id": "plume_red_v3",
    "name": "Красный дым",
    "name_en": "Red Smoke",
-   "thumb": "plume_red_v2.jpg",
-   "cover": "plume_red_v2_cover.mp4",
-   "inner": "plume_red_v2_inner.mp4",
-   "phone": "plume_red_v2_phone.mp4"
+   "thumb": "plume_red_v3.jpg",
+   "cover": "plume_red_v3_cover.mp4",
+   "inner": "plume_red_v3_inner.mp4",
+   "phone": "plume_red_v3_phone.mp4"
   },
   {
-   "id": "plume_blue_v1",
+   "id": "plume_blue_v2",
    "name": "Синий дым",
    "name_en": "Blue Smoke",
-   "thumb": "plume_blue_v1.jpg",
-   "cover": "plume_blue_v1_cover.mp4",
-   "inner": "plume_blue_v1_inner.mp4",
-   "phone": "plume_blue_v1_phone.mp4"
+   "thumb": "plume_blue_v2.jpg",
+   "cover": "plume_blue_v2_cover.mp4",
+   "inner": "plume_blue_v2_inner.mp4",
+   "phone": "plume_blue_v2_phone.mp4"
   },
   {
    "id": "rift_v5",
