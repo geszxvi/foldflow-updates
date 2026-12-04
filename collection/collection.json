@@ -42,12 +42,12 @@
    "inner": "smoke_v1_inner.mp4"
   },
   {
-   "id": "plume_red_v1",
+   "id": "plume_red_v2",
    "name": "Красный дым",
    "name_en": "Red Smoke\n",
-   "thumb": "plume_red_v1.jpg",
-   "cover": "plume_red_v1_cover.mp4",
-   "inner": "plume_red_v1_inner.mp4"
+   "thumb": "plume_red_v2.jpg",
+   "cover": "plume_red_v2_cover.mp4",
+   "inner": "plume_red_v2_inner.mp4"
   },
   {
    "id": "rift_v5",
