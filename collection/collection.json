@@ -8,7 +8,8 @@
    "thumb": "metal_v4.jpg",
    "cover": "metal_v4_cover.mp4",
    "inner": "metal_v4_inner.mp4",
-   "phone": "metal_v4_phone.mp4"
+   "phone": "metal_v4_phone.mp4",
+   "phone_thumb": "metal_v4_phone.jpg"
   },
   {
    "id": "flower_bl3",
@@ -17,7 +18,8 @@
    "thumb": "flower_bl3.jpg",
    "cover": "flower_bl3_cover.mp4",
    "inner": "flower_bl3_inner.mp4",
-   "phone": "flower_bl3_phone.mp4"
+   "phone": "flower_bl3_phone.mp4",
+   "phone_thumb": "flower_bl3_phone.jpg"
   },
   {
    "id": "orbits_v5",
@@ -26,7 +28,8 @@
    "thumb": "orbits_v5.jpg",
    "cover": "orbits_v5_cover.mp4",
    "inner": "orbits_v5_inner.mp4",
-   "phone": "orbits_v5_phone.mp4"
+   "phone": "orbits_v5_phone.mp4",
+   "phone_thumb": "orbits_v5_phone.jpg"
   },
   {
    "id": "blackhole_v9",
@@ -35,7 +38,8 @@
    "thumb": "blackhole_v9.jpg",
    "cover": "blackhole_v9_cover.mp4",
    "inner": "blackhole_v9_inner.mp4",
-   "phone": "blackhole_v9_phone.mp4"
+   "phone": "blackhole_v9_phone.mp4",
+   "phone_thumb": "blackhole_v9_phone.jpg"
   },
   {
    "id": "smoke_v2",
@@ -44,7 +48,8 @@
    "thumb": "smoke_v2.jpg",
    "cover": "smoke_v2_cover.mp4",
    "inner": "smoke_v2_inner.mp4",
-   "phone": "smoke_v2_phone.mp4"
+   "phone": "smoke_v2_phone.mp4",
+   "phone_thumb": "smoke_v2_phone.jpg"
   },
   {
    "id": "plume_red_v3",
@@ -53,7 +58,8 @@
    "thumb": "plume_red_v3.jpg",
    "cover": "plume_red_v3_cover.mp4",
    "inner": "plume_red_v3_inner.mp4",
-   "phone": "plume_red_v3_phone.mp4"
+   "phone": "plume_red_v3_phone.mp4",
+   "phone_thumb": "plume_red_v3_phone.jpg"
   },
   {
    "id": "plume_blue_v2",
@@ -62,7 +68,8 @@
    "thumb": "plume_blue_v2.jpg",
    "cover": "plume_blue_v2_cover.mp4",
    "inner": "plume_blue_v2_inner.mp4",
-   "phone": "plume_blue_v2_phone.mp4"
+   "phone": "plume_blue_v2_phone.mp4",
+   "phone_thumb": "plume_blue_v2_phone.jpg"
   },
   {
    "id": "rift_v5",
@@ -71,7 +78,8 @@
    "thumb": "rift_v5.jpg",
    "cover": "rift_v5_cover.mp4",
    "inner": "rift_v5_inner.mp4",
-   "phone": "rift_v5_phone.mp4"
+   "phone": "rift_v5_phone.mp4",
+   "phone_thumb": "rift_v5_phone.jpg"
   },
   {
    "id": "mercury_v2",
@@ -80,7 +88,8 @@
    "thumb": "mercury_v2.jpg",
    "cover": "mercury_v2_cover.mp4",
    "inner": "mercury_v2_inner.mp4",
-   "phone": "mercury_v2_phone.mp4"
+   "phone": "mercury_v2_phone.mp4",
+   "phone_thumb": "mercury_v2_phone.jpg"
   },
   {
    "id": "silk_v5",
@@ -89,7 +98,8 @@
    "thumb": "silk_v5.jpg",
    "cover": "silk_v5_cover.mp4",
    "inner": "silk_v5_inner.mp4",
-   "phone": "silk_v5_phone.mp4"
+   "phone": "silk_v5_phone.mp4",
+   "phone_thumb": "silk_v5_phone.jpg"
   },
   {
    "id": "sunrise_nasa",
@@ -98,7 +108,8 @@
    "thumb": "sunrise_nasa.jpg",
    "cover": "sunrise_nasa_cover.mp4",
    "inner": "sunrise_nasa_inner.mp4",
-   "phone": "sunrise_nasa_phone.mp4"
+   "phone": "sunrise_nasa_phone.mp4",
+   "phone_thumb": "sunrise_nasa_phone.jpg"
   },
   {
    "id": "aurora_nasa",
@@ -107,7 +118,8 @@
    "thumb": "aurora_nasa.jpg",
    "cover": "aurora_nasa_cover.mp4",
    "inner": "aurora_nasa_inner.mp4",
-   "phone": "aurora_nasa_phone.mp4"
+   "phone": "aurora_nasa_phone.mp4",
+   "phone_thumb": "aurora_nasa_phone.jpg"
   },
   {
    "id": "wave_v5",
@@ -116,7 +128,8 @@
    "thumb": "wave_v5.jpg",
    "cover": "wave_v5_cover.mp4",
    "inner": "wave_v5_inner.mp4",
-   "phone": "wave_v5_phone.mp4"
+   "phone": "wave_v5_phone.mp4",
+   "phone_thumb": "wave_v5_phone.jpg"
   },
   {
    "id": "spheres_v5",
@@ -125,7 +138,8 @@
    "thumb": "spheres_v5.jpg",
    "cover": "spheres_v5_cover.mp4",
    "inner": "spheres_v5_inner.mp4",
-   "phone": "spheres_v5_phone.mp4"
+   "phone": "spheres_v5_phone.mp4",
+   "phone_thumb": "spheres_v5_phone.jpg"
   }
  ]
 }
