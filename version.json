@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "11.27",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.27.apk",
-  "notes": "Быстрые эффекты: страницы листаются за пальцем, свайп срабатывает надёжнее."
+  "versionCode": 129,
+  "versionName": "11.28",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.28.apk",
+  "notes": "ИИ-генератор: поле запроса теперь пустое при каждом открытии."
 }
