@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "11.25",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.25.apk",
-  "notes": "«Эффекты»: раскрытие и смена настроек без рывков. Обычные телефоны: без слова «внешний», коллекция — вертикальными плитками."
+  "versionCode": 127,
+  "versionName": "11.26",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.26.apk",
+  "notes": "Коллекция на обычных телефонах: переход между частями анимации теперь без паузы."
 }
