@@ -1,6 +1,6 @@
 {
-  "versionCode": 127,
-  "versionName": "11.26",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.26.apk",
-  "notes": "Коллекция на обычных телефонах: переход между частями анимации теперь без паузы."
+  "versionCode": 128,
+  "versionName": "11.27",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.27.apk",
+  "notes": "Быстрые эффекты: страницы листаются за пальцем, свайп срабатывает надёжнее."
 }
