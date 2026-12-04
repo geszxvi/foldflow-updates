@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "11.17",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.17.apk",
-  "notes": "Маленький предпросмотр в «Эффектах» теперь правильного размера и не закрывает экран."
+  "versionCode": 119,
+  "versionName": "11.18",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.18.apk",
+  "notes": "Новые «Эффекты»: большой макет стоит на месте, эффекты переключаются вкладками, страница не прокручивается. На внутреннем экране макет слева, настройки справа."
 }
