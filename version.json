@@ -1,6 +1,6 @@
 {
-  "versionCode": 121,
-  "versionName": "11.20",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.20.apk",
-  "notes": "«Эффекты»: настройки раскрываются и сворачиваются плавно."
+  "versionCode": 122,
+  "versionName": "11.21",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.21.apk",
+  "notes": "«Эффекты»: раскрытие стало плавным, повторное нажатие закрывает настройки эффекта."
 }
