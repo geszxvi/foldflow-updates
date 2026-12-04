@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "11.15",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.15.apk",
-  "notes": "При раскрытии телефона сразу появляется первый кадр анимации — без чёрного экрана."
+  "versionCode": 117,
+  "versionName": "11.16",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.16.apk",
+  "notes": "Выбор нескольких обоев протягиванием пальца, новая панель выбора, обновлённые значки в настройках, предпросмотр эффектов всегда на виду, обои больше не застывают на первом или промежуточном кадре."
 }
