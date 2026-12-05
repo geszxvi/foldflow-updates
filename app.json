@@ -1,6 +1,6 @@
 {
-  "versionCode": 142,
-  "versionName": "12.0",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.0.apk",
-  "notes": "Fold Flow 12.0: новое имя, без встроенных обоев — выбирайте в каталоге."
+  "versionCode": 143,
+  "versionName": "12.1",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.1.apk",
+  "notes": "Резервная копия теперь сохраняет ключ Pixabay и генерации ИИ."
 }
