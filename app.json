@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "12.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.1.apk",
-  "notes": "Резервная копия теперь сохраняет ключ Pixabay и генерации ИИ."
+  "versionCode": 144,
+  "versionName": "12.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.2.apk",
+  "notes": "Подробный отчёт о зависаниях: что было на экране и что происходило перед этим."
 }
