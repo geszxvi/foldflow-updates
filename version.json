@@ -1,6 +1,6 @@
 {
-  "versionCode": 139,
-  "versionName": "11.38",
-  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.38.apk",
-  "notes": "Новый раздел ИИ: Nano Banana, «по описанию» и «изменить фото», пара для двух экранов, результат сразу на макетах."
+  "versionCode": 140,
+  "versionName": "11.39",
+  "apk": "https://raw.githubusercontent.com/geszxvi/w27-unfold-updates/main/W27Unfold-11.39.apk",
+  "notes": "ИИ: экран — значками, стили одной строкой, понятный счётчик. Повторы в «Моих обоях» склеиваются. В настройках — выбор языка."
 }
