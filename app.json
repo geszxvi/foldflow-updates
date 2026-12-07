@@ -1,6 +1,6 @@
 {
-  "versionCode": 147,
-  "versionName": "12.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.5.apk",
-  "notes": "Новый логотип Fold Flow. Мелкие исправления в разделе ИИ."
+  "versionCode": 148,
+  "versionName": "12.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.6.apk",
+  "notes": "Новый логотип Fold Flow: иконка больше не обрезается."
 }
