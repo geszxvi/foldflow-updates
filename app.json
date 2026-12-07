@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
-  "versionName": "12.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.4.apk",
-  "notes": "ИИ: результат не пропадает при складывании, просмотр на весь экран, аккуратная кнопка «Сохранить»."
+  "versionCode": 147,
+  "versionName": "12.5",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-updates/main/FoldFlow-12.5.apk",
+  "notes": "Новый логотип Fold Flow. Мелкие исправления в разделе ИИ."
 }
